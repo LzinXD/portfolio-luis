@@ -1,0 +1,58 @@
+import HudFrame from "./HudFrame";
+
+const ContactSection = () => {
+  return (
+    <section id="contact" className="py-24 bg-muted/20 relative">
+      <div className="absolute inset-0 scanline pointer-events-none opacity-30" />
+      <div className="container mx-auto px-6 relative z-10">
+        {/* Section header */}
+        <div className="flex items-center gap-4 mb-16">
+          <div className="w-12 h-px bg-danger" />
+          <h2 className="font-orbitron text-2xl font-bold text-foreground uppercase tracking-wider">
+            Comunicação
+          </h2>
+          <div className="flex-1 h-px bg-border" />
+          <span className="font-mono text-xs text-muted-foreground">FREQ_CHANNEL</span>
+        </div>
+
+        <div className="max-w-2xl mx-auto">
+          <HudFrame label="TRANSMISSÃO" className="p-8 bg-card/50 backdrop-blur-sm">
+            <p className="text-center text-muted-foreground mb-8 font-mono text-sm">
+              &gt; Canal aberto para novas missões e colaborações
+            </p>
+
+            <div className="space-y-4">
+              {[
+                { label: "EMAIL", value: "dev@phantom.ops", href: "mailto:dev@phantom.ops" },
+                { label: "GITHUB", value: "github.com/venom-dev", href: "https://github.com" },
+                { label: "LINKEDIN", value: "linkedin.com/in/venom-dev", href: "https://linkedin.com" },
+              ].map((link) => (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between p-4 border border-border hover:border-tactical/50 transition-all duration-300 group"
+                >
+                  <span className="font-mono text-xs text-muted-foreground tracking-widest">{link.label}</span>
+                  <span className="font-rajdhani text-foreground group-hover:text-tactical transition-colors">
+                    {link.value}
+                  </span>
+                </a>
+              ))}
+            </div>
+
+            {/* Codec decoration */}
+            <div className="mt-8 pt-6 border-t border-border flex items-center justify-center gap-4">
+              <div className="w-3 h-3 border border-tactical rotate-45" />
+              <span className="font-mono text-xs text-muted-foreground">CODEC 140.85</span>
+              <div className="w-3 h-3 border border-tactical rotate-45" />
+            </div>
+          </HudFrame>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default ContactSection;
