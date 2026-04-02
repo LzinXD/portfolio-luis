@@ -1,4 +1,5 @@
 import HudFrame from "./HudFrame";
+import devAvatar from "@/assets/dev-avatar-placeholder.jpg";
 
 const AboutSection = () => {
   return (
