@@ -6,53 +6,53 @@
 
 @layer base {
   :root {
-    --background: 200 10% 6%;
-    --foreground: 45 10% 80%;
+    --background: 195 15% 14%;
+    --foreground: 45 15% 88%;
 
-    --card: 200 8% 10%;
-    --card-foreground: 45 10% 80%;
+    --card: 195 12% 18%;
+    --card-foreground: 45 15% 88%;
 
-    --popover: 200 8% 10%;
-    --popover-foreground: 45 10% 80%;
+    --popover: 195 12% 18%;
+    --popover-foreground: 45 15% 88%;
 
-    --primary: 80 40% 35%;
-    --primary-foreground: 200 10% 6%;
+    --primary: 80 50% 42%;
+    --primary-foreground: 195 15% 10%;
 
-    --secondary: 35 20% 20%;
-    --secondary-foreground: 45 10% 75%;
+    --secondary: 35 20% 28%;
+    --secondary-foreground: 45 15% 82%;
 
-    --muted: 200 8% 14%;
-    --muted-foreground: 200 5% 50%;
+    --muted: 195 10% 24%;
+    --muted-foreground: 195 8% 58%;
 
-    --accent: 0 75% 50%;
+    --accent: 0 75% 55%;
     --accent-foreground: 0 0% 98%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 80 20% 20%;
-    --input: 200 8% 18%;
-    --ring: 80 40% 35%;
+    --border: 80 18% 30%;
+    --input: 195 10% 26%;
+    --ring: 80 50% 42%;
 
     --radius: 0.25rem;
 
-    --tactical: 80 40% 35%;
-    --tactical-foreground: 200 10% 6%;
-    --tactical-glow: 80 60% 45%;
-    --danger: 0 75% 50%;
-    --danger-glow: 0 90% 60%;
-    --hud-line: 80 30% 25%;
-    --sand: 35 30% 55%;
-    --diamond: 45 15% 70%;
+    --tactical: 80 50% 42%;
+    --tactical-foreground: 195 15% 10%;
+    --tactical-glow: 80 65% 52%;
+    --danger: 0 75% 55%;
+    --danger-glow: 0 90% 65%;
+    --hud-line: 80 25% 35%;
+    --sand: 35 35% 62%;
+    --diamond: 45 20% 75%;
 
-    --sidebar-background: 200 8% 8%;
-    --sidebar-foreground: 45 10% 80%;
-    --sidebar-primary: 80 40% 35%;
-    --sidebar-primary-foreground: 200 10% 6%;
-    --sidebar-accent: 200 8% 14%;
-    --sidebar-accent-foreground: 45 10% 80%;
-    --sidebar-border: 80 20% 20%;
-    --sidebar-ring: 80 40% 35%;
+    --sidebar-background: 195 12% 16%;
+    --sidebar-foreground: 45 15% 88%;
+    --sidebar-primary: 80 50% 42%;
+    --sidebar-primary-foreground: 195 15% 10%;
+    --sidebar-accent: 195 10% 24%;
+    --sidebar-accent-foreground: 45 15% 88%;
+    --sidebar-border: 80 18% 30%;
+    --sidebar-ring: 80 50% 42%;
   }
 }
 
