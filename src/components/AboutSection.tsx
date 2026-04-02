@@ -16,6 +16,26 @@ const AboutSection = () => {
           <span className="font-mono text-xs text-muted-foreground">OPERATIVE_PROFILE</span>
         </div>
 
+        {/* Dev Photo */}
+        <div className="flex justify-center mb-12">
+          <HudFrame label="OPERATIVE" className="p-2 bg-card/50 backdrop-blur-sm inline-block">
+            <div className="relative w-48 h-48 md:w-56 md:h-56 overflow-hidden border border-tactical/30">
+              <img
+                src={devAvatar}
+                alt="Developer photo"
+                loading="lazy"
+                width={512}
+                height={512}
+                className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+              />
+              <div className="absolute inset-0 scanline pointer-events-none opacity-40" />
+              <div className="absolute bottom-0 left-0 right-0 bg-background/80 px-3 py-1.5 font-mono text-xs text-tactical text-center tracking-widest">
+                ◆ CODENAME: VENOM ◆
+              </div>
+            </div>
+          </HudFrame>
+        </div>
+
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Main bio */}
           <div className="lg:col-span-2">
