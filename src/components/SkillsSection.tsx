@@ -1,4 +1,5 @@
 import HudFrame from "./HudFrame";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const skills = [
   { category: "LINGUAGENS", items: ["TypeScript", "JavaScript", "Python", "Rust", "Go"] },

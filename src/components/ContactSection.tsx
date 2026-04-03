@@ -1,4 +1,5 @@
 import HudFrame from "./HudFrame";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const ContactSection = () => {
   const { ref, isVisible } = useScrollReveal();
