@@ -1,6 +1,7 @@
 import HudFrame from "./HudFrame";
 import { Button } from "./ui/button";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
+import { useEffect, useRef, useState } from "react";
 
 const projects = [
   {
