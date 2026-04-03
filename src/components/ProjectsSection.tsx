@@ -1,5 +1,6 @@
 import HudFrame from "./HudFrame";
 import { Button } from "./ui/button";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const projects = [
   {
@@ -47,8 +48,9 @@ const statusColor: Record<string, string> = {
 };
 
 const ProjectsSection = () => {
+  const { ref, isVisible } = useScrollReveal();
   return (
-    <section id="projects" className="py-24 bg-muted/30 relative">
+    <section id="projects" ref={ref} className={`py-24 bg-muted/30 relative transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
       <div className="absolute inset-0 scanline pointer-events-none opacity-30" />
       <div className="container mx-auto px-6 relative z-10">
         {/* Section header */}
