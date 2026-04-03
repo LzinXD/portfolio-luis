@@ -8,8 +8,9 @@ const skills = [
 ];
 
 const SkillsSection = () => {
+  const { ref, isVisible } = useScrollReveal();
   return (
-    <section id="skills" className="py-24 relative">
+    <section id="skills" ref={ref} className={`py-24 relative transition-all duration-700 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}>
       <div className="absolute inset-0 scanline pointer-events-none opacity-50" />
       <div className="container mx-auto px-6 relative z-10">
         {/* Section header */}
