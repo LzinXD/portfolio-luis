@@ -1,7 +1,9 @@
 import HudFrame from "./HudFrame";
 import devAvatar from "@/assets/dev-avatar-placeholder.jpg";
+import { useScrollReveal } from "@/hooks/useScrollReveal";
 
 const AboutSection = () => {
+  const { ref, isVisible } = useScrollReveal();
   return (
     <section id="about" className="py-24 relative">
       <div className="absolute inset-0 scanline pointer-events-none opacity-30" />
