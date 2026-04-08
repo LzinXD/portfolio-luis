@@ -3,6 +3,15 @@ import { Button } from "./ui/button";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { useEffect, useRef, useState } from "react";
 
+// Importe suas imagens da pasta src/assets aqui:
+// import project1Img from "@/assets/project1.jpg";
+// import project2Img from "@/assets/project2.jpg";
+// import project3Img from "@/assets/project3.jpg";
+// import project4Img from "@/assets/project4.jpg";
+
+// Placeholder padrão enquanto não há imagens
+const placeholderImg = "/placeholder.svg";
+
 const projects = [
   {
     codename: "PHANTOM PAIN",
@@ -10,7 +19,7 @@ const projects = [
     description: "Plataforma de comércio eletrônico de alta performance com pagamentos integrados e gestão de inventário em tempo real.",
     tech: ["React", "Node.js", "PostgreSQL", "Stripe"],
     status: "DEPLOYED",
-    image: "/placeholder.svg",
+    image: placeholderImg, // substitua por: project1Img
     github: "https://github.com",
   },
   {
@@ -19,7 +28,7 @@ const projects = [
     description: "Painel de análise de dados com visualizações interativas e relatórios automatizados para tomada de decisão.",
     tech: ["Next.js", "D3.js", "Python", "AWS"],
     status: "ACTIVE",
-    image: "/placeholder.svg",
+    image: placeholderImg, // substitua por: project2Img
     github: "https://github.com",
   },
   {
@@ -28,7 +37,7 @@ const projects = [
     description: "API RESTful para rede social com autenticação, feeds em tempo real e sistema de mensagens.",
     tech: ["Go", "Redis", "Docker", "gRPC"],
     status: "DEPLOYED",
-    image: "/placeholder.svg",
+    image: placeholderImg, // substitua por: project3Img
     github: "https://github.com",
   },
   {
@@ -37,7 +46,7 @@ const projects = [
     description: "Assistente de código com IA integrada para revisão automática, sugestões de refactoring e documentação.",
     tech: ["Python", "TypeScript", "OpenAI", "VSCode"],
     status: "IN_DEV",
-    image: "/placeholder.svg",
+    image: placeholderImg, // substitua por: project4Img
     github: "https://github.com",
   },
 ];
