@@ -69,7 +69,7 @@ const AboutSection = () => {
 
               {/* Codinome exibido na base da imagem */}
               <div className="absolute bottom-0 left-0 right-0 bg-background/80 px-3 py-1.5 font-mono text-xs text-tactical text-center tracking-widest">
-                ◆ CODENAME:LznXD ◆
+                ◆ NAME:Luis Bacelar ◆
               </div>
             </div>
           </HudFrame>
@@ -84,7 +84,7 @@ const AboutSection = () => {
 
               {/* Texto principal */}
               <p className="text-foreground text-lg font-rajdhani leading-relaxed mb-4">
-                Sobre mim
+                SOBRE
               </p>
 
               {/* Texto secundário */}

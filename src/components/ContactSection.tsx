@@ -82,7 +82,7 @@ const ContactSection = () => {
               <textarea
                 name="message"
                 placeholder="SUA MENSAGEM"
-                rows="5"
+                rows={5}
                 value={form.message}
                 onChange={handleChange}
                 required

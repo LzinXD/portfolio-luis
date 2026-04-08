@@ -28,13 +28,13 @@ const HeroSection = () => {
           <div className="flex items-center gap-3 mb-4 animate-slide-in">
             <div className="w-8 h-px bg-tactical" />
             <span className="font-mono text-xs uppercase tracking-[0.4em] text-tactical">
-              Codename: Developer
+              Codename:Luis Bacelar
             </span>
           </div>
 
           {/* Main title */}
           <h1 className="font-orbitron text-5xl md:text-7xl font-bold text-foreground mb-2 animate-fade-up" style={{ animationDelay: '0.1s' }}>
-            VENOM
+            LznXD
           </h1>
           <h1 className="font-orbitron text-5xl md:text-7xl font-bold text-tactical text-glow-tactical mb-6 animate-fade-up" style={{ animationDelay: '0.2s' }}>
             DEVELOPER
@@ -45,8 +45,7 @@ const HeroSection = () => {
             Full Stack Developer — Tactical Solutions Architect
           </p>
           <p className="font-mono text-sm text-muted-foreground max-w-lg animate-fade-up" style={{ animationDelay: '0.4s' }}>
-            &gt; Construindo software que faz a diferença. Especializado em
-            aplicações web de alta performance e sistemas escaláveis.
+            &gt; Especializado em aplicações web de alta performance e sistemas escaláveis.
           </p>
 
           {/* CTA */}
