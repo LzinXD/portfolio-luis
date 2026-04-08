@@ -32,7 +32,7 @@ const NavBar = () => {
           onClick={(e) => handleNav(e, "#")}
           className="font-orbitron text-sm font-bold text-tactical tracking-widest hover:text-glow-tactical transition-all duration-300"
         >
-          ◆ DIAMOND DEV
+           DIAMOND DEV
         </a>
 
         {/* Desktop links */}

@@ -46,7 +46,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
           Diamond Dogs
         </h1>
         <p className="font-mono text-xs text-muted-foreground mt-2 tracking-widest">
-          TACTICAL PORTFOLIO SYSTEM
+          PORTFOLIO SYSTEM
         </p>
       </div>
 
@@ -58,10 +58,17 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
             style={{ width: `${progress}%` }}
           />
         </div>
+        
         <div className="flex justify-between mt-2 font-mono text-xs">
           <span className="text-tactical animate-scan-pulse">{statusText}</span>
           <span className="text-muted-foreground">{Math.floor(progress)}%</span>
         </div>
+      </div>
+
+      <div className="text-center">
+        <p className="font-mono text-xs text-muted-foreground mt-2 tracking-widest">
+          by LzinXD
+        </p>
       </div>
 
       {/* HUD corners */}
