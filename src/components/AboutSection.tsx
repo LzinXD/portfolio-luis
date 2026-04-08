@@ -118,7 +118,7 @@ const AboutSection = () => {
                 className="p-5 bg-card/50 backdrop-blur-sm text-center"
               >
                 {/* Valor da estatística */}
-                <div className="font-orbitron text-3xl font-bold text-tactical text-glow-tactical mb-1">
+                <div className="font-orbitron text-3xl font-bold text-tactical text-glow-tactical mb-1 glitch" data-text={stat.value}>
                   {stat.value}
                 </div>
 
