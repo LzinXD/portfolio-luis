@@ -25,9 +25,9 @@ const ContactSection = () => {
 
             <div className="space-y-4">
               {[
-                { label: "EMAIL", value: "dev@phantom.ops", href: "mailto:dev@phantom.ops" },
-                { label: "GITHUB", value: "github.com/venom-dev", href: "https://github.com" },
-                { label: "LINKEDIN", value: "linkedin.com/in/venom-dev", href: "https://linkedin.com" },
+                { label: "EMAIL", value: "jlbcnm@gmail.com", href: "mailto:jlbcnm@gmail.com" },
+                { label: "GITHUB", value: "github.com/LzinXD", href: "https://github.com/LzinXD" },
+                { label: "LINKEDIN", value: "linkedin.com/in/luis-bacelar", href: "https://www.linkedin.com/in/luis-bacelar-9a355928a/" },
               ].map((link) => (
                 <a
                   key={link.label}
