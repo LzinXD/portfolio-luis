@@ -2,7 +2,7 @@
 import HudFrame from "./HudFrame";
 
 // Importa a imagem do avatar do desenvolvedor
-import devAvatar from "@/./assets/Luis.jpg";
+import devAvatar from "@/./assets//images/Luis.jpg";
 
 // Hook customizado para animação ao aparecer na tela (scroll)
 import { useScrollReveal } from "@/hooks/useScrollReveal";
