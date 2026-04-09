@@ -58,7 +58,7 @@ const NavBar = () => {
         </button>
       </div>
 
-      {/* Mobile menu */}
+      {/* Menu mobile */}
       <div
         className={`md:hidden border-t border-border bg-background/95 backdrop-blur-md overflow-hidden transition-all duration-400 ${
           open ? "max-h-60 opacity-100" : "max-h-0 opacity-0"

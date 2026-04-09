@@ -67,7 +67,7 @@ const LoadingScreen = ({ onComplete }: { onComplete: () => void }) => {
 
       <div className="text-center">
         <p className="font-mono text-xs text-muted-foreground mt-2 tracking-widest">
-          by LzinXD
+          by LznXD
         </p>
       </div>
 

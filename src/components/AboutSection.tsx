@@ -58,7 +58,6 @@ const AboutSection = () => {
               <img
                 src={devAvatar}
                 alt="Developer photo"
-                loading="lazy"
                 width={512}
                 height={512}
                 className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
@@ -69,7 +68,7 @@ const AboutSection = () => {
 
               {/* Codinome exibido na base da imagem */}
               <div className="absolute bottom-0 left-0 right-0 bg-background/80 px-3 py-1.5 font-mono text-xs text-tactical text-center tracking-widest">
-                ◆ NAME:Luis Bacelar ◆
+                 NAME:LUIS BACELAR 
               </div>
             </div>
           </HudFrame>

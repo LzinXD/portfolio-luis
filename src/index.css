@@ -249,14 +249,16 @@
 
 .glitch::before {
   color: hsl(190 100% 60%);
-  animation: glitch-anim-1 6s infinite linear alternate-reverse;
+  animation: glitch-anim-1 s infinite linear alternate-reverse;
   text-shadow: -2px 0 hsl(190 100% 60%);
   mix-blend-mode: screen;
 }
 
 .glitch::after {
   color: hsl(0 100% 60%);
-  animation: glitch-anim-2 8s infinite linear alternate;
+  animation: glitch-anim-2 2s infinite linear alternate;
   text-shadow: 2px 0 hsl(0 100% 60%);
   mix-blend-mode: screen;
 }
+
+
