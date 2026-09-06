@@ -1,0 +1,170 @@
+/* ==========================================================================
+   COMPONENTES DO HUD E DESIGN SYSTEM TÁTICO
+   Estruturas com cantos em "L", scanlines, cabeçalhos e botões.
+   ========================================================================== */
+
+/* Container centralizado com limite de largura */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Espaçamento padrão vertical para as seções */
+.section-padding {
+  padding: 6rem 0;
+  position: relative;
+}
+
+/* Fundo sutil para alternância de contraste entre seções */
+.bg-subtle {
+  background-color: hsla(0, 5%, 25%, 0.15);
+}
+
+/* Linhas de varredura (Scanline estilo CRT) */
+.scanline {
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    hsla(0, 65%, 50%, 0.03) 2px,
+    hsla(0, 65%, 50%, 0.03) 4px
+  );
+}
+
+/* Moldura HUD com cantos em L (mira militar) */
+.hud-frame {
+  position: relative;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card-blur);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.hud-frame::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 12px;
+  height: 12px;
+  border-top: 2px solid var(--color-tactical);
+  border-left: 2px solid var(--color-tactical);
+  pointer-events: none;
+}
+
+.hud-frame::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 12px;
+  height: 12px;
+  border-bottom: 2px solid var(--color-tactical);
+  border-right: 2px solid var(--color-tactical);
+  pointer-events: none;
+}
+
+/* Etiqueta superior da moldura HUD */
+.hud-label {
+  position: absolute;
+  top: -10px;
+  left: 16px;
+  background-color: var(--color-bg);
+  padding: 0 8px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: var(--color-tactical);
+  z-index: 2;
+}
+
+/* Cabeçalho padrão de cada seção */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 4rem;
+}
+
+.section-header .line-accent {
+  width: 48px;
+  height: 2px;
+  background-color: var(--color-danger);
+}
+
+.section-header.tactical-accent .line-accent {
+  background-color: var(--color-tactical);
+}
+
+.section-header .section-title {
+  font-family: var(--font-orbitron);
+  font-size: 1.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+.section-header .divider-line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-border);
+}
+
+.section-header .section-tag {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.15em;
+}
+
+/* Botões com visual militar */
+.btn-tactical {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: var(--color-tactical);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  padding: 0.75rem 1.75rem;
+  border: 1px solid hsla(0, 80%, 58%, 0.3);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-tactical:hover {
+  background-color: var(--color-tactical-glow);
+  box-shadow: 0 0 20px hsla(0, 80%, 58%, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  padding: 0.75rem 1.75rem;
+  border: 1px solid var(--color-border);
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  border-color: var(--color-tactical);
+  color: var(--color-tactical);
+  transform: translateY(-2px);
+}

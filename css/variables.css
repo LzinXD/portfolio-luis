@@ -1,0 +1,61 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS, VARIÁVEIS E RESET
+   Define as fontes, paleta de cores táticas e o reset básico da página.
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  /* Cores de fundo e superfícies */
+  --color-bg: hsl(0, 5%, 12%);
+  --color-card: hsl(0, 5%, 16%);
+  --color-card-blur: hsla(0, 5%, 16%, 0.65);
+  --color-muted: hsl(0, 5%, 25%);
+  --color-border: hsl(0, 15%, 28%);
+
+  /* Cores de texto */
+  --color-text: hsl(0, 10%, 90%);
+  --color-text-muted: hsl(0, 5%, 55%);
+  --color-sand: hsl(0, 8%, 55%);
+
+  /* Cores de destaque tático (vermelho militar e alerta âmbar) */
+  --color-tactical: hsl(0, 65%, 50%);
+  --color-tactical-glow: hsl(0, 80%, 58%);
+  --color-danger: hsl(35, 90%, 55%);
+  --color-danger-glow: hsl(35, 95%, 65%);
+
+  /* Fontes utilizadas */
+  --font-orbitron: 'Orbitron', sans-serif;
+  --font-rajdhani: 'Rajdhani', sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+}
+
+/* Reset básico para manter proporções consistentes */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-rajdhani);
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Classes utilitárias de fonte e cor */
+.font-orbitron { font-family: var(--font-orbitron); }
+.font-mono { font-family: var(--font-mono); }
+.font-rajdhani { font-family: var(--font-rajdhani); }
+
+.text-tactical { color: var(--color-tactical); }
+.text-danger { color: var(--color-danger); }
+.text-muted { color: var(--color-text-muted); }
+.text-sand { color: var(--color-sand); }

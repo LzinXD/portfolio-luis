@@ -1,0 +1,40 @@
+/* ==========================================================================
+   ARQUIVO PRINCIPAL DE ESTILOS (INDEX / MASTER)
+   Importa todos os módulos individuais da pasta ./css/ organizados por função.
+   ========================================================================== */
+
+/* 1. Variáveis de cores, fontes e reset geral */
+@import './css/variables.css';
+
+/* 2. Animações, efeitos glitch e transições de scroll */
+@import './css/animations.css';
+
+/* 3. Componentes HUD (molduras, cantos em L, botões e cabeçalhos) */
+@import './css/hud.css';
+
+/* 4. Tela de carregamento (Boot Screen) */
+@import './css/loading.css';
+
+/* 5. Barra de navegação fixa e menu retrátil mobile */
+@import './css/navbar.css';
+
+/* 6. Seção Hero (Destaque principal e telemetria) */
+@import './css/hero.css';
+
+/* 7. Seção Skills (Arsenal tático e barras de maestria) */
+@import './css/skills.css';
+
+/* 8. Seção Missões (Cartões de projetos e tags tecnológicas) */
+@import './css/projects.css';
+
+/* 9. Seção Intel (Foto, biografia e estatísticas com glitch) */
+@import './css/about.css';
+
+/* 10. Seção Comunicação (Formulário tático e links de contato) */
+@import './css/contact.css';
+
+/* 11. Rodapé (Footer com copyright e assinatura) */
+@import './css/footer.css';
+
+/* 12. Responsividade global (Media Queries para tablets e celulares) */
+@import './css/responsive.css';

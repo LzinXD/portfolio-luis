@@ -1,0 +1,92 @@
+/* ==========================================================================
+   TELA DE CARREGAMENTO (BOOT SCREEN)
+   Efeito visual de terminal e barra de progresso exibida na abertura do site.
+   ========================================================================== */
+
+#loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  transition: opacity 0.5s ease-out, visibility 0.5s ease-out;
+}
+
+#loading-screen.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.loading-logo-icon {
+  font-family: var(--font-orbitron);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-tactical);
+  margin-bottom: 0.5rem;
+}
+
+.loading-title {
+  font-family: var(--font-orbitron);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.loading-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.2em;
+  margin-top: 0.5rem;
+}
+
+.loading-bar-container {
+  width: 90%;
+  max-width: 320px;
+}
+
+.loading-bar-track {
+  height: 4px;
+  background-color: var(--color-border);
+  overflow: hidden;
+}
+
+.loading-bar-fill {
+  height: 100%;
+  width: 0%;
+  background-color: var(--color-tactical);
+  transition: width 0.1s ease-out;
+}
+
+.loading-status-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+/* Decorações no canto da tela de carregamento */
+.loading-corner-top {
+  position: absolute;
+  top: 1rem;
+  left: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: hsla(0, 65%, 50%, 0.4);
+}
+
+.loading-corner-bottom {
+  position: absolute;
+  bottom: 1rem;
+  right: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,49 @@
+/* ==========================================================================
+   RESPONSIVIDADE (MEDIA QUERIES)
+   Adaptações específicas de layout para tablets e smartphones.
+   ========================================================================== */
+
+/* Telas médias e grandes (Tablets e Desktop) */
+@media (min-width: 768px) {
+  .footer-inner {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .hero-side-bars {
+    display: flex;
+  }
+}
+
+/* Telas pequenas (Smartphones) */
+@media (max-width: 768px) {
+  /* Esconde menu normal e mostra botão hamburguer */
+  .nav-links {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-mobile-menu {
+    display: flex;
+  }
+
+  /* Ajusta grid de Sobre para coluna única */
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo-container {
+    width: 180px;
+    height: 180px;
+  }
+
+  /* Oculta telemetrias secundárias nos cantos do Hero para não sobrepor o texto */
+  .hud-info-top-left,
+  .hud-info-top-right,
+  .hud-info-bottom-left {
+    display: none;
+  }
+}

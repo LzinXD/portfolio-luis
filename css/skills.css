@@ -1,0 +1,57 @@
+/* ==========================================================================
+   SEÇÃO SKILLS (ARSENAL TÁTICO)
+   Blocos com molduras HUD agrupando tecnologias e barras de maestria.
+   ========================================================================== */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.skill-card {
+  padding: 2rem 1.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.skill-category-title {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  color: var(--color-tactical);
+  letter-spacing: 0.2em;
+  margin-bottom: 1.25rem;
+}
+
+.skill-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.skill-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.skill-item .arrow {
+  color: var(--color-danger);
+  font-size: 0.8rem;
+}
+
+.skill-progress-track {
+  height: 4px;
+  background-color: var(--color-muted);
+  overflow: hidden;
+}
+
+.skill-progress-bar {
+  height: 100%;
+  background-color: var(--color-tactical);
+  transition: width 1s ease-in-out;
+}

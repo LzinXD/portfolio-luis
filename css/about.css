@@ -1,0 +1,120 @@
+/* ==========================================================================
+   SEÇÃO INTEL (SOBRE O OPERADOR)
+   Foto com moldura tática, biografia, disponibilidade e estatísticas de rank.
+   ========================================================================== */
+
+.about-avatar-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.about-avatar-card {
+  padding: 0.5rem;
+  display: inline-block;
+}
+
+.about-photo-container {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  overflow: hidden;
+  border: 1px solid hsla(0, 65%, 50%, 0.3);
+}
+
+.about-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transition: filter 0.6s ease;
+}
+
+.about-photo:hover {
+  filter: grayscale(0%);
+}
+
+.about-photo-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: hsla(0, 5%, 12%, 0.85);
+  padding: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-tactical);
+  text-align: center;
+  letter-spacing: 0.15em;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.about-bio-card {
+  padding: 2.5rem;
+}
+
+.about-bio-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  letter-spacing: 0.05em;
+}
+
+.about-bio-text {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+}
+
+.about-status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-tactical);
+  border-radius: 50%;
+  animation: scanPulse 2s ease-in-out infinite;
+}
+
+.about-status-text {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-tactical);
+  letter-spacing: 0.1em;
+}
+
+.stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.stat-card {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.stat-value {
+  font-family: var(--font-orbitron);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--color-tactical);
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.2em;
+}
