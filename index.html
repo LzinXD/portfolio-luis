@@ -29,6 +29,9 @@
          Efeito de terminal que exibe progresso simulado e desaparece em seguida.
          ==================================================================== -->
     <div id="loading-screen">
+      <!-- Áudio tático do Codec na inicialização automática -->
+      <audio id="loading-audio" src="./assets/sons/call.mp3" autoplay playsinline preload="auto"></audio>
+
       <!-- Linhas de varredura (scanline) de fundo -->
       <div class="scanline" style="position: absolute; inset: 0; pointer-events: none; opacity: 0.2;"></div>
 
@@ -43,8 +46,16 @@
         <p class="loading-subtitle">PORTFOLIO SYSTEM</p>
       </div>
 
-      <!-- Barra de progresso com porcentagem e status -->
-      <div class="loading-bar-container">
+      <!-- Botão de Inicialização Tático -->
+      <div id="loading-trigger-container" class="loading-trigger-container">
+        <button id="loading-start-btn" class="loading-start-btn font-mono" type="button">
+          [ INICIAR SISTEMA // CODEC 140.85 ]
+        </button>
+        <span class="loading-trigger-tip font-mono">▸ CLIQUE NO BOTÃO OU NA TELA PARA INICIALIZAR</span>
+      </div>
+
+      <!-- Barra de progresso com porcentagem e status (inicia após o clique) -->
+      <div id="loading-progress-area" class="loading-bar-container" style="display: none;">
         <div class="loading-bar-track">
           <div id="loading-bar" class="loading-bar-fill"></div>
         </div>
