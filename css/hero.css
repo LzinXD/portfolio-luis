@@ -171,22 +171,64 @@
   color: hsla(0, 0%, 80%, 0.85);
   max-width: 560px;
   line-height: 1.7;
+  margin-bottom: 1.25rem;
+}
+
+/* Tag de localização e disponibilidade operacional */
+.hero-location-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.12em;
   margin-bottom: 2rem;
 }
 
-/* Botões com corte chanfrado militar */
+/* Botões com corte chanfrado militar e atalhos */
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.25rem;
+  align-items: center;
+  gap: 1rem;
   margin-bottom: 2.75rem;
 }
 
 .hero-btn {
   position: relative;
   clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
-  padding: 0.85rem 2rem;
+  padding: 0.85rem 1.75rem;
   font-weight: 700;
+}
+
+/* Atalhos sociais táticos */
+.hero-social-shortcuts {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hero-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  background: hsla(0, 5%, 15%, 0.6);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.hero-social-btn:hover {
+  border-color: var(--color-tactical);
+  color: #fff;
+  background: hsla(0, 65%, 50%, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 0 12px hsla(0, 65%, 50%, 0.3);
 }
 
 /* Estatísticas rápidas na base */
