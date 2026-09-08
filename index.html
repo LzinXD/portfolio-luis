@@ -108,6 +108,10 @@
          3. SEÇÃO HERO (APRESENTAÇÃO PRINCIPAL)
          Primeira seção visível com títulos chamativos, imagem de fundo e botões.
          ==================================================================== -->
+    <!-- ====================================================================
+         3. SEÇÃO HERO (APRESENTAÇÃO PRINCIPAL)
+         Layout split tático com pitch operacional e HUD holográfico com radar.
+         ==================================================================== -->
     <section class="hero-section" id="hero">
       <!-- Imagem de fundo e sobreposições em degradê e scanline -->
       <div class="hero-bg-container">
@@ -117,45 +121,115 @@
       </div>
 
       <!-- Informações de telemetria nos cantos (estilo HUD) -->
-      <div class="hud-info-top-left animate-scan-pulse">▸ SYSTEM ONLINE</div>
-      <div class="hud-info-top-right">STATUS: <span class="text-tactical">ACTIVE</span></div>
-      <div class="hud-info-bottom-left">LAT 00.0000 / LON 00.0000</div>
+      <div class="hud-info-top-left animate-scan-pulse">▸ SYSTEM ONLINE // CODEC 140.85</div>
+      <div class="hud-info-top-right">THREAT LEVEL: <span class="text-tactical">SECURE</span></div>
+      <div class="hud-info-bottom-left font-mono">LAT -23.5505 / LON -46.6333</div>
 
-      <!-- Conteúdo central do Hero -->
-      <div class="container hero-content">
-        <!-- Marcador de codinome do desenvolvedor -->
-        <div class="hero-codename">
-          <div class="line"></div>
-          <span>Codename: Luis Bacelar</span>
+      <!-- Grid Principal do Hero (2 Colunas) -->
+      <div class="container hero-grid">
+        <!-- Lado Esquerdo: Identidade & Chamada de Ação -->
+        <div class="hero-left">
+          <!-- Badge de Status de Disponibilidade -->
+          <div class="hero-status-badge font-mono">
+            <span class="status-pulse-dot"></span>
+            <span class="status-badge-text">DISPONÍVEL PARA MISSÕES</span>
+            <span class="status-badge-code">[ACTIVE]</span>
+          </div>
+
+          <!-- Marcador de codinome -->
+          <div class="hero-codename">
+            <div class="line"></div>
+            <span>CODENAME // LznXD</span>
+          </div>
+
+          <!-- Títulos principais -->
+          <h1 class="hero-title-main">LUIS BACELAR</h1>
+          <h2 class="hero-title-sub text-glow-tactical">FULL STACK DEVELOPER</h2>
+
+          <!-- Descrição operacional -->
+          <p class="hero-desc">
+            &gt; Estudadente de análise e desenvolvimento de sistemas, com interests em IA, Dados e automação.
+          </p>
+
+          <!-- Botões de ação rápida -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn-tactical hero-btn">
+              <span>▸ INICIAR MISSÕES</span>
+            </a>
+            <a href="#contact" class="btn-outline hero-btn">
+              <span>TRANSMITIR SINAL</span>
+            </a>
+          </div>
+
+          <!-- Estatísticas rápidas de combate / experiência -->
+          <div class="hero-quick-stats">
+            <div class="stat-divider"></div>
+            <div class="stat-box">
+              <span class="stat-num font-orbitron">10+</span>
+              <span class="stat-lbl font-mono">MISSÕES FEITAS</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-box">
+              <span class="stat-num font-orbitron">99.9%</span>
+              <span class="stat-lbl font-mono">SYS UPTIME</span>
+            </div>
+          </div>
         </div>
 
-        <!-- Títulos principais com tipografia futurista -->
-        <h1 class="hero-title-main">LznXD</h1>
-        <h1 class="hero-title-sub text-glow-tactical">DEVELOPER</h1>
+        <!-- Lado Direito: Painel HUD Holográfico com Radar Sonar -->
+        <div class="hero-right">
+          <div class="hero-hud-card hud-frame">
+            <!-- Cabeçalho do HUD Card -->
+            <div class="hud-card-header font-mono">
+              <span class="hud-card-title">▸ iDROID // RADAR_SURVEILLANCE</span>
+              <span class="hud-card-freq">140.85 MHz</span>
+            </div>
 
-        <!-- Subtítulos e resumo de atuação -->
-        <p class="hero-role">Full Stack Developer — Tactical Solutions Architect</p>
-        <p class="hero-desc">
-          &gt; Especializado em aplicações web de alta performance e sistemas escaláveis.
-        </p>
+            <!-- Visualizador Central do Radar -->
+            <div class="radar-container">
+              <!-- Círculos concêntricos e mira -->
+              <div class="radar-circle radar-circle-lg"></div>
+              <div class="radar-circle radar-circle-md"></div>
+              <div class="radar-circle radar-circle-sm"></div>
+              <div class="radar-crosshair-h"></div>
+              <div class="radar-crosshair-v"></div>
 
-        <!-- Botões de ação rápida -->
-        <div class="hero-actions">
-          <a href="#projects" class="btn-tactical">▸ VER PROJETOS</a>
-          <a href="#contact" class="btn-outline">CONTATO</a>
+              <!-- Feixe de varredura do sonar giratório -->
+              <div class="radar-sonar-sweep"></div>
+
+              <!-- Pontos de alvos / blips táticos detectados -->
+              <div class="radar-blip blip-1" title="bolsista da fapema">
+                <span class="blip-dot"></span>
+                <span class="blip-tag font-mono">JOVEM_TECH</span>
+              </div>
+              <div class="radar-blip blip-2" title="Cursando Análise e Desenvolvimento de Sistemas">
+                <span class="blip-dot"></span>
+                <span class="blip-tag font-mono">UNDB</span>
+              </div>
+              <div class="radar-blip blip-3" title="Formacao tecnica em full-stack">
+                <span class="blip-dot"></span>
+                <span class="blip-tag font-mono">SENAI</span>
+              </div>
+            </div>
+
+            <!-- Telemetria e diagnóstico abaixo do radar -->
+            <div class="hud-card-footer font-mono">
+              <div class="hud-telemetry-row">
+                <span class="telemetry-label">SONAR STATUS:</span>
+                <span class="telemetry-value text-tactical animate-scan-pulse">ACTIVE SWEEP</span>
+              </div>
+              <div class="hud-telemetry-row">
+                <span class="telemetry-label">ARSENAL EM CAMPO:</span>
+                <div class="hud-tech-tags">
+                  <span class="hud-tag">PHP</span>
+                  <span class="hud-tag">JAVASCRIPT</span>
+                  <span class="hud-tag">MYSQL</span>
+                  <span class="hud-tag">PYTHON</span>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-
-      <!-- Barras decorativas na lateral direita (somente telas grandes) -->
-      <div class="hero-side-bars" aria-hidden="true">
-        <div class="hero-bar" style="opacity: 0.2;"></div>
-        <div class="hero-bar" style="opacity: 0.3;"></div>
-        <div class="hero-bar" style="opacity: 0.4;"></div>
-        <div class="hero-bar" style="opacity: 0.5;"></div>
-        <div class="hero-bar" style="opacity: 0.6;"></div>
-        <div class="hero-bar" style="opacity: 0.7;"></div>
-        <div class="hero-bar" style="opacity: 0.8;"></div>
-        <div class="hero-bar" style="opacity: 0.9;"></div>
       </div>
     </section>
 
@@ -187,8 +261,8 @@
                 <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">TypeScript</span></li>
                 <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">JavaScript</span></li>
                 <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">Python</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">Rust</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">Go</span></li>
+                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">PHP</span></li>
+                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">MYSQL</span></li>
               </ul>
             </div>
             <!-- Barra de maestria -->
@@ -205,9 +279,8 @@
               <ul class="skill-list">
                 <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">React</span></li>
                 <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">Next.js</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">Vue</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">Tailwind CSS</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">Three.js</span></li>
+                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">HTML</span></li>
+                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">CSS</span></li>
               </ul>
             </div>
             <div class="skill-progress-track">
