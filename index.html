@@ -28,7 +28,7 @@
          ==================================================================== -->
     <div id="loading-screen">
       <!-- Áudio tático do Codec na inicialização automática -->
-      <audio id="loading-audio" src="./assets/sons/call.mp3" autoplay playsinline preload="auto"></audio>
+      <audio id="loading-audio" src="./assets/sons/call.mp3" playsinline preload="none"></audio>
 
       <!-- Linhas de varredura (scanline) de fundo -->
       <div class="scanline" style="position: absolute; inset: 0; pointer-events: none; opacity: 0.2;"></div>
@@ -113,17 +113,12 @@
     <section class="hero-section" id="hero">
       <!-- Imagem de fundo e sobreposições em degradê e scanline -->
       <div class="hero-bg-container">
-        <video autoplay muted loop playsinline>
+          <video autoplay muted loop playsinline preload="none">
           <source src="assets/images/fundo_Hero.mp4" type="video/mp4">
         </video>
         <div class="hero-gradient-overlay"></div>
         <div class="scanline" style="position: absolute; inset: 0; pointer-events: none;"></div>
       </div>
-
-      <!-- Informações de telemetria nos cantos (estilo HUD) -->
-      <div class="hud-info-top-left animate-scan-pulse">▸ SYSTEM ONLINE // CODEC 140.85</div>
-      <div class="hud-info-top-right">THREAT LEVEL: <span class="text-tactical">SECURE</span></div>
-      <div class="hud-info-bottom-left font-mono">LAT -23.5505 / LON -46.6333</div>
 
       <!-- Grid Principal do Hero (2 Colunas) -->
       <div class="container hero-grid">
@@ -176,23 +171,6 @@
             </a>
           </div>
 
-          <!-- Credenciais reais e estatísticas de combate -->
-          <div class="hero-quick-stats">
-            <div class="stat-box">
-              <span class="stat-num font-orbitron">10+</span>
-              <span class="stat-lbl font-mono">MISSÕES FEITAS</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-box">
-              <span class="stat-num font-orbitron">UNDB</span>
-              <span class="stat-lbl font-mono">GRADUAÇÃO ADS</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-box">
-              <span class="stat-num font-orbitron">FAPEMA</span>
-              <span class="stat-lbl font-mono">BOLSISTA JOVEM TECH</span>
-            </div>
-          </div>
         </div>
 
         <!-- Lado Direito: Painel HUD Holográfico com Radar Sonar -->
@@ -231,22 +209,6 @@
               </div>
             </div>
 
-            <!-- Telemetria e diagnóstico abaixo do radar -->
-            <div class="hud-card-footer font-mono">
-              <div class="hud-telemetry-row">
-                <span class="telemetry-label">SONAR STATUS:</span>
-                <span class="telemetry-value text-tactical animate-scan-pulse">ACTIVE SWEEP</span>
-              </div>
-              <div class="hud-telemetry-row">
-                <span class="telemetry-label">ARSENAL EM CAMPO:</span>
-                <div class="hud-tech-tags">
-                  <span class="hud-tag">PHP</span>
-                  <span class="hud-tag">JAVASCRIPT</span>
-                  <span class="hud-tag">MYSQL</span>
-                  <span class="hud-tag">PYTHON</span>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -257,16 +219,12 @@
          Quadro com competências divididas em categorias e barras indicativas.
          ==================================================================== -->
     <section class="section-padding reveal" id="skills">
-      <!-- Linha de scanline suave no fundo -->
-      <div class="scanline" style="position: absolute; inset: 0; pointer-events: none; opacity: 0.5;"></div>
-
       <div class="container" style="position: relative; z-index: 2;">
         <!-- Cabeçalho da seção com linha de destaque -->
         <div class="section-header">
           <div class="line-accent"></div>
           <h2 class="section-title">Arsenal</h2>
           <div class="divider-line"></div>
-          <span class="section-tag">SKILL_MATRIX</span>
         </div>
 
         <!-- Grid com os 4 blocos de habilidades -->
@@ -351,15 +309,12 @@
          Exibição dos projetos desenvolvidos com tags tecnológicas e link para o GitHub.
          ==================================================================== -->
     <section class="section-padding bg-subtle reveal" id="projects">
-      <div class="scanline" style="position: absolute; inset: 0; pointer-events: none; opacity: 0.3;"></div>
-
       <div class="container" style="position: relative; z-index: 2;">
         <!-- Cabeçalho com linha de destaque tática -->
         <div class="section-header tactical-accent">
           <div class="line-accent"></div>
           <h2 class="section-title">Missões</h2>
           <div class="divider-line"></div>
-          <span class="section-tag">PROJECT_LOG</span>
         </div>
 
         <!-- Grade de cartões de projetos -->
@@ -369,7 +324,6 @@
             <div class="project-thumbnail">
               <img src="./assets/placeholder.svg" alt="Preview Phantom Pain" class="project-img" />
               <div class="project-overlay"></div>
-              <span class="project-mission-badge">MISSION_01</span>
               <span class="project-status-badge status-deployed">[DEPLOYED]</span>
             </div>
             <div class="project-body">
@@ -398,7 +352,6 @@
             <div class="project-thumbnail">
               <img src="./assets/placeholder.svg" alt="Preview Ground Zeroes" class="project-img" />
               <div class="project-overlay"></div>
-              <span class="project-mission-badge">MISSION_02</span>
               <span class="project-status-badge status-active">[ACTIVE]</span>
             </div>
             <div class="project-body">
@@ -426,7 +379,6 @@
             <div class="project-thumbnail">
               <img src="./assets/placeholder.svg" alt="Preview Peace Walker" class="project-img" />
               <div class="project-overlay"></div>
-              <span class="project-mission-badge">MISSION_03</span>
               <span class="project-status-badge status-deployed">[DEPLOYED]</span>
             </div>
             <div class="project-body">
@@ -454,7 +406,6 @@
             <div class="project-thumbnail">
               <img src="./assets/placeholder.svg" alt="Preview Snake Eater" class="project-img" />
               <div class="project-overlay"></div>
-              <span class="project-mission-badge">MISSION_04</span>
               <span class="project-status-badge status-in-dev">[IN_DEV]</span>
             </div>
             <div class="project-body">
@@ -485,15 +436,12 @@
          Foto com moldura HUD, biografia e estatísticas com efeito glitch.
          ==================================================================== -->
     <section class="section-padding reveal" id="about">
-      <div class="scanline" style="position: absolute; inset: 0; pointer-events: none; opacity: 0.3;"></div>
-
       <div class="container" style="position: relative; z-index: 2;">
         <!-- Cabeçalho da seção -->
         <div class="section-header tactical-accent">
           <div class="line-accent"></div>
           <h2 class="section-title">Intel</h2>
           <div class="divider-line"></div>
-          <span class="section-tag">OPERATIVE_PROFILE</span>
         </div>
 
         <!-- Foto centralizada do operador com efeito HUD -->
@@ -555,15 +503,12 @@
          Formulário funcional e links diretos (Email, GitHub, LinkedIn).
          ==================================================================== -->
     <section class="section-padding bg-subtle reveal" id="contact">
-      <div class="scanline" style="position: absolute; inset: 0; pointer-events: none; opacity: 0.3;"></div>
-
       <div class="container" style="position: relative; z-index: 2;">
         <!-- Cabeçalho -->
         <div class="section-header">
           <div class="line-accent"></div>
           <h2 class="section-title">Comunicação</h2>
           <div class="divider-line"></div>
-          <span class="section-tag">FREQ_CHANNEL</span>
         </div>
 
         <div class="contact-container">
@@ -633,12 +578,6 @@
               </a>
             </div>
 
-            <!-- Detalhe decorativo com frequência de Codec (Easter egg) -->
-            <div class="codec-freq-wrapper">
-              <div class="codec-diamond"></div>
-              <span class="codec-text">CODEC 140.85</span>
-              <div class="codec-diamond"></div>
-            </div>
           </div>
         </div>
       </div>

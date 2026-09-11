@@ -31,6 +31,7 @@ export function initTacticalCursor() {
   let trailX  = -100, trailY = -100;
   let isActive = false;
   let trailTimeout;
+  let trailFrame = null;
 
   // 4. Acompanha movimento do mouse
   document.addEventListener("mousemove", (e) => {
@@ -48,17 +49,22 @@ export function initTacticalCursor() {
     dot.style.top      = `${mouseY}px`;
     reticle.style.left = `${mouseX}px`;
     reticle.style.top  = `${mouseY}px`;
+
+    if (!trailFrame) trailFrame = requestAnimationFrame(animateTrail);
   });
 
   // 5. Trail com lerp (interpolação) para efeito de lag suave
   function animateTrail() {
+    trailFrame = null;
     trailX += (mouseX - trailX) * 0.12;
     trailY += (mouseY - trailY) * 0.12;
     trail.style.left = `${trailX}px`;
     trail.style.top  = `${trailY}px`;
-    requestAnimationFrame(animateTrail);
+
+    if (Math.abs(mouseX - trailX) > 0.1 || Math.abs(mouseY - trailY) > 0.1) {
+      trailFrame = requestAnimationFrame(animateTrail);
+    }
   }
-  animateTrail();
 
   // 6. Estado de hover sobre elementos interativos — expande o retículo
   const interactives = "a, button, [role='button'], .btn-tactical, .btn-outline, .hero-social-btn, .radar-blip, .nav-link, .nav-logo";

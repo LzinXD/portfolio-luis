@@ -11,6 +11,38 @@ import { initScrollReveal } from "./js/reveal.js";
 import { initContactForm } from "./js/contact.js";
 import { initTacticalCursor } from "./js/cursor.js";
 
+function initPerformanceOptimizations() {
+  const video = document.querySelector(".hero-bg-container video");
+  const projects = document.getElementById("projects");
+
+  if (projects && "IntersectionObserver" in window) {
+    const backgroundObserver = new IntersectionObserver(([entry], observer) => {
+      if (!entry.isIntersecting) return;
+      projects.classList.add("projects-bg-loaded");
+      observer.disconnect();
+    }, { rootMargin: "300px 0px" });
+
+    backgroundObserver.observe(projects);
+  }
+
+  if (!video) return;
+
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reducedMotion) return;
+
+  if ("IntersectionObserver" in window) {
+    const videoObserver = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    }, { rootMargin: "100px 0px" });
+
+    videoObserver.observe(video);
+  }
+}
+
 // 2. Inicialização quando a árvore DOM estiver totalmente carregada
 document.addEventListener("DOMContentLoaded", () => {
   initLoadingScreen();  // Barra de carregamento simulada
@@ -19,4 +51,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initScrollReveal();   // Efeito de entrada suave dos elementos ao rolar
   initContactForm();    // Validação e envio do formulário de transmissão
   initTacticalCursor(); // Cursor com mira de retículo tático HUD
+  initPerformanceOptimizations();
 });
