@@ -1,0 +1,117 @@
+/* ============================================================================
+   CURSOR TATICO (MILITARY RETICLE)
+   ============================================================================ */
+
+#cursor-reticle,
+#cursor-dot,
+#cursor-trail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform, opacity;
+}
+
+#cursor-reticle {
+  z-index: 10001;
+  --cursor-size: 28px;
+  --cursor-arm: 8px;
+  width: var(--cursor-size);
+  height: var(--cursor-size);
+  margin: calc(var(--cursor-size) / -2) 0 0 calc(var(--cursor-size) / -2);
+  opacity: 0.9;
+  transition: width 180ms ease, height 180ms ease, margin 180ms ease, opacity 180ms ease;
+}
+
+#cursor-reticle::before,
+#cursor-reticle::after {
+  content: "";
+  position: absolute;
+  background: var(--color-tactical-glow);
+  box-shadow: 0 0 6px hsla(0, 80%, 58%, 0.7);
+}
+
+#cursor-reticle::before {
+  top: calc(50% - 0.5px);
+  left: 0;
+  width: var(--cursor-arm);
+  height: 1px;
+  box-shadow: calc(var(--cursor-size) - var(--cursor-arm)) 0 6px hsla(0, 80%, 58%, 0.7);
+}
+
+#cursor-reticle::after {
+  top: 0;
+  left: calc(50% - 0.5px);
+  width: 1px;
+  height: var(--cursor-arm);
+  box-shadow: 0 calc(var(--cursor-size) - var(--cursor-arm)) 6px hsla(0, 80%, 58%, 0.7);
+}
+
+#cursor-dot {
+  z-index: 10003;
+  width: 4px;
+  height: 4px;
+  margin: -2px 0 0 -2px;
+  border-radius: 50%;
+  background: var(--color-tactical-glow);
+  box-shadow: 0 0 7px 2px hsla(0, 80%, 58%, 0.75);
+  transition: transform 140ms ease, background-color 140ms ease, box-shadow 140ms ease, opacity 180ms ease;
+}
+
+#cursor-trail {
+  z-index: 10000;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border: 1px solid hsla(0, 80%, 58%, 0.35);
+  border-radius: 50%;
+  background: hsla(0, 80%, 58%, 0.08);
+  box-shadow: 0 0 12px hsla(0, 80%, 58%, 0.35);
+  opacity: 0;
+  transition: opacity 240ms ease, width 180ms ease, height 180ms ease, margin 180ms ease;
+}
+
+#cursor-trail.cursor-trailing {
+  opacity: 0.8;
+}
+
+#cursor-reticle.cursor-active {
+  --cursor-size: 38px;
+  --cursor-arm: 11px;
+  width: var(--cursor-size);
+  height: var(--cursor-size);
+  margin: calc(var(--cursor-size) / -2) 0 0 calc(var(--cursor-size) / -2);
+}
+
+#cursor-dot.cursor-active {
+  transform: scale(1.45);
+  background: #ff5c5c;
+  box-shadow: 0 0 10px 3px hsla(0, 80%, 58%, 0.9);
+}
+
+#cursor-reticle.cursor-click {
+  animation: tacticalCursorPulse 260ms ease-out;
+}
+
+#cursor-dot.cursor-click {
+  transform: scale(0.65);
+}
+
+@keyframes tacticalCursorPulse {
+  0% { transform: scale(1); }
+  45% { transform: scale(0.82); }
+  100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #cursor-reticle,
+  #cursor-dot,
+  #cursor-trail {
+    transition: none;
+  }
+
+  #cursor-reticle.cursor-click {
+    animation: none;
+  }
+}

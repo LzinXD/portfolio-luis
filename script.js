@@ -9,6 +9,7 @@ import { initMobileMenu } from "./js/menu.js";
 import { initSmoothScroll } from "./js/scroll.js";
 import { initScrollReveal } from "./js/reveal.js";
 import { initContactForm } from "./js/contact.js";
+import { initTacticalCursor } from "./js/cursor.js";
 
 // 2. Inicialização quando a árvore DOM estiver totalmente carregada
 document.addEventListener("DOMContentLoaded", () => {
@@ -17,4 +18,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initSmoothScroll();   // Rolagem suave dos links de navegação
   initScrollReveal();   // Efeito de entrada suave dos elementos ao rolar
   initContactForm();    // Validação e envio do formulário de transmissão
+  initTacticalCursor(); // Cursor com mira de retículo tático HUD
 });

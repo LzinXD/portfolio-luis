@@ -38,3 +38,6 @@
 
 /* 12. Responsividade global (Media Queries para tablets e celulares) */
 @import './css/responsive.css';
+
+/* 13. Cursor customizado estilo mira HUD tática */
+@import './css/cursor.css';
