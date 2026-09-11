@@ -21,23 +21,26 @@
 /* 6. Seção Hero (Destaque principal e telemetria) */
 @import './css/hero.css';
 
-/* 7. Seção Skills (Arsenal tático e barras de maestria) */
+/* 7. Seção interativa com modelo 3D */
+@import './css/dance.css';
+
+/* 8. Seção Skills (Arsenal tático e barras de maestria) */
 @import './css/skills.css';
 
-/* 8. Seção Missões (Cartões de projetos e tags tecnológicas) */
+/* 9. Seção Missões (Cartões de projetos e tags tecnológicas) */
 @import './css/projects.css';
 
-/* 9. Seção Intel (Foto, biografia e estatísticas com glitch) */
+/* 10. Seção Intel (Foto, biografia e estatísticas com glitch) */
 @import './css/about.css';
 
-/* 10. Seção Comunicação (Formulário tático e links de contato) */
+/* 11. Seção Comunicação (Formulário tático e links de contato) */
 @import './css/contact.css';
 
-/* 11. Rodapé (Footer com copyright e assinatura) */
+/* 12. Rodapé (Footer com copyright e assinatura) */
 @import './css/footer.css';
 
-/* 12. Responsividade global (Media Queries para tablets e celulares) */
+/* 13. Responsividade global (Media Queries para tablets e celulares) */
 @import './css/responsive.css';
 
-/* 13. Cursor customizado estilo mira HUD tática */
+/* 14. Cursor customizado estilo mira HUD tática */
 @import './css/cursor.css';

@@ -19,6 +19,9 @@
 
     <!-- Folha de estilo externa (CSS puro) -->
     <link rel="stylesheet" href="./style.css" />
+
+    <!-- Visualizador leve para o modelo 3D local -->
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer/dist/model-viewer.min.js"></script>
   </head>
 
   <body>
@@ -215,7 +218,30 @@
     </section>
 
     <!-- ====================================================================
-         4. SEÇÃO SKILLS (ARSENAL TÁTICO)
+         4. SEÇÃO 3D (LET'S DANCE)
+         Exibição interativa do modelo 3D com rotação automática.
+         ==================================================================== -->
+    <section class="dance-section" id="dance">
+      <div class="dance-glow" aria-hidden="true"></div>
+      <div class="container dance-layout">
+        <div class="dance-heading">
+          <h2 class="dance-title">Let's dance!</h2>
+        </div>
+
+        <model-viewer
+          alt="Modelo 3D de uma espada Muramasa"
+          auto-rotate
+          rotation-per-second="18deg"
+          loading="lazy"
+          shadow-intensity="0.8"
+          exposure="0.85"
+          aria-label="Modelo 3D giratório de uma espada Muramasa">
+        </model-viewer>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. SEÇÃO SKILLS (ARSENAL TÁTICO)
          Quadro com competências divididas em categorias e barras indicativas.
          ==================================================================== -->
     <section class="section-padding reveal" id="skills">

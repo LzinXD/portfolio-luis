@@ -10,10 +10,14 @@ import { initSmoothScroll } from "./js/scroll.js";
 import { initScrollReveal } from "./js/reveal.js";
 import { initContactForm } from "./js/contact.js";
 import { initTacticalCursor } from "./js/cursor.js";
+import modelSrc from "./assets/3d/high-frequence_vibration_muramasa.glb";
 
 function initPerformanceOptimizations() {
+  const model = document.querySelector("model-viewer");
   const video = document.querySelector(".hero-bg-container video");
   const projects = document.getElementById("projects");
+
+  if (model) model.setAttribute("src", modelSrc);
 
   if (projects && "IntersectionObserver" in window) {
     const backgroundObserver = new IntersectionObserver(([entry], observer) => {
