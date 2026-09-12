@@ -42,6 +42,8 @@ html {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
   background-color: var(--color-bg);
   color: var(--color-text);
   font-family: var(--font-rajdhani);
@@ -49,6 +51,14 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
 }
+
+/* Ordem visual das seções principais */
+#hero { order: 1; }
+#dance { order: 2; }
+#about { order: 3; }
+#projects { order: 4; }
+#contact { order: 5; }
+#footer { order: 6; }
 
 /* Classes utilitárias de fonte e cor */
 .font-orbitron { font-family: var(--font-orbitron); }
