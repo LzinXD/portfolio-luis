@@ -47,6 +47,67 @@ function initPerformanceOptimizations() {
   }
 }
 
+function initCodecInterface() {
+  const meter = document.getElementById("codec-signal-meter");
+  const dialog = document.getElementById("codec-dialog");
+  const dialogText = document.getElementById("codec-dialog-text");
+
+  if (!meter || !dialog || !dialogText) return;
+
+  for (let index = 0; index < 12; index += 1) {
+    const bar = document.createElement("span");
+    bar.className = `codec-meter-bar${index < 10 ? " active" : ""}`;
+    bar.style.width = `${Math.max(100 - index ** 1.6, 15)}%`;
+    meter.appendChild(bar);
+  }
+
+  const messages = [
+    "Sou um desenvolvedor full-stack com paixão por criar soluções inovadoras e eficientes.",
+    "Estudante de Análise e Desenvolvimento de Sistemas, com interesse em IA, Dados e Automação."
+  ];
+  let messageIndex = 0;
+  let characterIndex = 0;
+  let typingTimer;
+
+  const typeMessage = () => {
+    const message = messages[messageIndex];
+    if (characterIndex >= message.length) return;
+
+    dialogText.textContent += message[characterIndex];
+    characterIndex += 1;
+    typingTimer = window.setTimeout(typeMessage, 28);
+  };
+
+  const startMessage = () => {
+    window.clearTimeout(typingTimer);
+    characterIndex = 0;
+    dialogText.textContent = "";
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      dialogText.textContent = messages[messageIndex];
+      characterIndex = messages[messageIndex].length;
+      return;
+    }
+
+    typeMessage();
+  };
+
+  dialog.addEventListener("click", () => {
+    const message = messages[messageIndex];
+    if (characterIndex < message.length) {
+      window.clearTimeout(typingTimer);
+      dialogText.textContent = message;
+      characterIndex = message.length;
+      return;
+    }
+
+    messageIndex = (messageIndex + 1) % messages.length;
+    startMessage();
+  });
+
+  startMessage();
+}
+
 // 2. Inicialização quando a árvore DOM estiver totalmente carregada
 document.addEventListener("DOMContentLoaded", () => {
   initLoadingScreen();  // Barra de carregamento simulada
@@ -56,4 +117,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initContactForm();    // Validação e envio do formulário de transmissão
   initTacticalCursor(); // Cursor com mira de retículo tático HUD
   initPerformanceOptimizations();
+  initCodecInterface();   // Interface Codec da seção Intel
 });

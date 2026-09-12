@@ -365,92 +365,61 @@
       </div>
     </section>
 
-    <!-- ====================================================================
-          5. SEÇÃO INTEL (SOBRE O OPERATIVO)
-         Foto com moldura HUD, biografia e estatísticas com efeito glitch.
-         ==================================================================== -->
-    <section class="section-padding reveal" id="about">
-      <div class="container" style="position: relative; z-index: 2;">
-        <!-- Cabeçalho da seção -->
-        <div class="section-header tactical-accent">
-          <div class="line-accent"></div>
-          <h2 class="section-title">Intel</h2>
-          <div class="divider-line"></div>
-        </div>
+     <!-- ====================================================================
+          5. SEÇÃO SOBRE O OPERATIVO
+          Interface Codec com frequência, sinal, biografia e dados do operador.
+          ==================================================================== -->
+     <section class="section-padding reveal" id="about">
+       <div class="container" style="position: relative; z-index: 2;">
+         <div class="section-header tactical-accent">
+           <div class="line-accent"></div>
+           <h2 class="section-title">CODEC</h2>
+           <div class="divider-line"></div>
+         </div>
 
-        <!-- Foto centralizada do operador com efeito HUD -->
-        <div class="about-avatar-wrapper">
-          <div class="hud-frame about-avatar-card">
-            <div class="hud-label">OPERATIVE</div>
-            <div class="about-photo-container">
-              <img src="./assets/images/Luis.jpg" alt="Foto de Luis Bacelar" class="about-photo" />
-              <div class="scanline" style="position: absolute; inset: 0; pointer-events: none; opacity: 0.4;"></div>
-              <div class="about-photo-label">NAME: LUIS BACELAR</div>
-            </div>
-          </div>
-        </div>
+         <div class="codec-container hud-frame">
+           <div class="codec-top-panel">
+             <div class="codec-portrait">
+               <img src="./assets/images/Luis.jpg" alt="Foto de Luis Bacelar" class="about-photo" />
+               <span class="codec-portrait-label">OPERATIVE<br />LUIS</span>
+             </div>
 
-        <!-- Grid: Biografia à esquerda e estatísticas à direita -->
-        <div class="about-grid">
-          <!-- Card de Biografia -->
-          <div class="hud-frame about-bio-card">
-            <div class="hud-label">BIO</div>
-            <h3 class="about-bio-heading">SOBRE</h3>
-            <p class="about-bio-text">
-              Sou um desenvolvedor full-stack com uma paixão por criar soluções inovadoras e eficientes.
-              Estou em busca de novos desafios que me permitam aplicar minha criatividade e habilidades técnicas.
-            </p>
+             <div class="codec-display">
+               <div class="codec-display-header">
+                 <span>PTT // INTEL_CHANNEL</span>
+                 <span class="codec-live"><span></span> LIVE</span>
+               </div>
+               <div class="codec-signal-meter" id="codec-signal-meter" aria-label="Força do sinal"></div>
+               <div class="codec-frequency">140.85 <small>MHz</small></div>
+               <div class="codec-controls">
+                 <span>▼ MEM. 01</span>
+                 <span>▲ TUNE ►</span>
+               </div>
+             </div>
 
-            <!-- Status de disponibilidade para contratação/projetos -->
-            <div class="about-status-indicator">
-              <div class="pulse-dot"></div>
-              <span class="about-status-text">DISPONÍVEL PARA NOVOS PROJETOS</span>
-            </div>
-          </div>
+             <div class="codec-portrait codec-secondary-portrait" aria-hidden="true">
+               <div class="codec-monogram">L<span>XD</span></div>
+               <span class="codec-portrait-label">FULL<br />STACK</span>
+             </div>
+           </div>
 
-          <!-- Cards de estatísticas (com efeito Glitch) -->
-          <div class="stats-container">
-            <!-- Anos de Experiência -->
-            <div class="hud-frame stat-card">
-              <div class="stat-value glitch text-glow-tactical" data-text="5+">5+</div>
-              <div class="stat-label">ANOS EXP.</div>
-            </div>
+           <button class="codec-dialog" id="codec-dialog" type="button" aria-label="Avançar mensagem da Intel">
+             <span class="codec-dialog-label">▸ TRANSMISSÃO // SOBRE O OPERADOR</span>
+             <span class="codec-dialog-text" id="codec-dialog-text"></span><span class="codec-cursor" aria-hidden="true"></span>
+         </button>
+         </div>
 
-            <!-- Projetos Concluídos -->
-            <div class="hud-frame stat-card">
-              <div class="stat-value glitch text-glow-tactical" data-text="30+">30+</div>
-              <div class="stat-label">PROJETOS</div>
-            </div>
-
-            <!-- Classificação de Rank -->
-            <div class="hud-frame stat-card">
-              <div class="stat-value glitch text-glow-tactical" data-text="S">S</div>
-              <div class="stat-label">RANK</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Linguagens principais do operador -->
-        <div class="skills-grid">
-          <div class="hud-frame skill-card">
-            <div class="hud-label">01</div>
-            <div>
-              <h3 class="skill-category-title">LINGUAGENS</h3>
-              <ul class="skill-list">
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">TypeScript</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">JavaScript</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">Python</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">PHP</span></li>
-                <li class="skill-item"><span class="arrow">▸</span><span class="font-rajdhani">MYSQL</span></li>
-              </ul>
-            </div>
-            <div class="skill-progress-track">
-              <div class="skill-progress-bar" style="width: 75%;"></div>
-            </div>
-          </div>
-        </div>
-        </div>
-      </section>
+         <div class="about-data-grid">
+           <div class="hud-frame about-languages">
+             <div class="hud-label">LANGUAGES</div>
+             <div class="about-language-list">
+               <span>TypeScript</span><span>JavaScript</span><span>Python</span><span>PHP</span><span>MYSQL</span>
+             </div>
+             <div class="skill-progress-track"><div class="skill-progress-bar" style="width: 75%;"></div></div>
+           </div>
+         </div>
+       </div>
+     </section>
 
     <!-- ====================================================================
           6. SEÇÃO COMUNICAÇÃO (CONTATO DIRETO)

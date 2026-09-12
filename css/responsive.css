@@ -30,14 +30,9 @@
     display: flex;
   }
 
-  /* Ajusta grid de Sobre para coluna única */
-  .about-grid {
+  /* Ajusta os dados da Intel para coluna única */
+  .about-data-grid {
     grid-template-columns: 1fr;
-  }
-
-  .about-photo-container {
-    width: 180px;
-    height: 180px;
   }
 
   /* Oculta telemetrias secundárias nos cantos do Hero para não sobrepor o texto */
