@@ -24,7 +24,7 @@
   inset: 0;
   background: radial-gradient(
     circle at 70% 50%,
-    hsla(0, 75%, 45%, 0.08) 0%,
+    hsla(0, 75%, 45%, 0.03) 0%,
     transparent 60%
   ),
   linear-gradient(
@@ -311,11 +311,11 @@
   border-radius: 50%;
   background: radial-gradient(
     circle,
-    hsla(0, 65%, 50%, 0.08) 0%,
+    hsla(0, 65%, 50%, 0.03) 0%,
     hsla(0, 5%, 8%, 0.9) 70%
   );
   border: 1px solid hsla(0, 65%, 50%, 0.4);
-  box-shadow: 0 0 25px hsla(0, 65%, 50%, 0.15);
+  box-shadow: 0 0 25px hsla(0, 65%, 50%, 0.08);
   overflow: hidden;
 }
 
