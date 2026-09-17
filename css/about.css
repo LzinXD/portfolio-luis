@@ -67,17 +67,21 @@
   right: 0;
   bottom: 0;
   left: 0;
-  padding: 0.45rem;
+  min-height: 2.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.45rem;
   color: var(--codec-accent);
   background: hsla(0, 20%, 5%, 0.9);
   font: 0.72rem/1.25 var(--font-mono);
   letter-spacing: 0.16em;
   text-align: center;
+  text-transform: uppercase;
 }
 
 .codec-secondary-portrait {
-  display: grid;
-  place-items: center;
+  position: relative;
   background: radial-gradient(circle, hsla(0, 65%, 50%, 0.18), transparent 68%), hsla(0, 30%, 8%, 0.9);
 }
 
