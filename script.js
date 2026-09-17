@@ -62,8 +62,12 @@ function initCodecInterface() {
   }
 
   const messages = [
-    "Sou um desenvolvedor full-stack com paixão por criar soluções inovadoras e eficientes.",
-    "Estudante de Análise e Desenvolvimento de Sistemas, com interesse em IA, Dados e Automação."
+    "Meu nome é João Luis mas gosto de ser chamado so de Luis, atualmente estou cursando Analise e Desenvolvimento de Sistemas na UNDB, tenho formação técnica em Desenvolvimento de Sistemas pelo SENAI. Tenho interesse em novas tecnologia, programação, IA e DADOS, Minha lingua de programação favoria e Python.",
+    "Participei do 2º Hackathon do CREA MA 2026, no qual minha equipe recebeu Menção Honrosa, e também participei do Hackathon da Transparência do STC Maranhão, experiências nas quais contribuíram para o meu desenvolvimento",
+    "Além disso, faço parte do Programa Jovem Tech, uma iniciativa do Grupo Mateus em parceria com o Porto do Itaqui, voltada ao desenvolvimento e à preparação de jovens para o mercado de tecnologia. A participação no programa representa uma oportunidade de conhecimento técnico, desenvolver competências profissionais e conhecer mais de perto os desafios e as possibilidades da área de tecnologia dentro de grandes organizações.",
+    "Além da tecnologia sou apaixonado por jogos, Meu jogo favorito é The Witcher 3, principalmente pela construção do seu universo e pela forma como suas escolhas influenciam a experiência. Também tenho grande interesse pela franquia Metal Gear, especialmente pela narrativa, personagens e a maneira como os jogos misturam tecnologia, estratégia e questões relacionadas à humanidade.",
+    "Também gosto bastante de música e estou quase sempre com fones de ouvido, seja estudando, programando ou simplesmente durante o dia. Outro dos meus hobbies é assistir animes e séries, especialmente obras que apresentam histórias envolventes, personagens bem desenvolvidos e universos interessantes.",
+    "Acredito que esses interesses também fazem parte de quem sou e influenciam minha forma de enxergar criatividade, tecnologia e entretenimento."
   ];
   let messageIndex = 0;
   let characterIndex = 0;
