@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0d0d"/>
+      <stop offset="100%" stop-color="#160808"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255, 60, 60, 0.08)" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255, 60, 60, 0.15)"/>
+    </pattern>
+  </defs>
+
+  <!-- Fundo com degradê tático -->
+  <rect width="800" height="500" fill="url(#bgGrad)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect width="800" height="500" fill="url(#dots)" opacity="0.5"/>
+
+  <!-- Moldura HUD com cantos em mira -->
+  <rect x="40" y="40" width="720" height="420" fill="none" stroke="rgba(255, 60, 60, 0.2)" stroke-width="1" stroke-dasharray="8 6"/>
+
+  <!-- Cantos táticos HUD -->
+  <path d="M 30 65 L 30 30 L 65 30" fill="none" stroke="#e63946" stroke-width="2.5"/>
+  <path d="M 770 65 L 770 30 L 735 30" fill="none" stroke="#e63946" stroke-width="2.5"/>
+  <path d="M 30 435 L 30 470 L 65 470" fill="none" stroke="#e63946" stroke-width="2.5"/>
+  <path d="M 770 435 L 770 470 L 735 470" fill="none" stroke="#e63946" stroke-width="2.5"/>
+
+  <!-- Retículo / Mira central -->
+  <circle cx="400" cy="230" r="60" fill="none" stroke="rgba(230, 57, 70, 0.3)" stroke-width="1.5"/>
+  <circle cx="400" cy="230" r="40" fill="none" stroke="rgba(230, 57, 70, 0.5)" stroke-width="1" stroke-dasharray="4 4"/>
+  <circle cx="400" cy="230" r="4" fill="#e63946"/>
+  <line x1="320" y1="230" x2="480" y2="230" stroke="rgba(230, 57, 70, 0.25)" stroke-width="1"/>
+  <line x1="400" y1="150" x2="400" y2="310" stroke="rgba(230, 57, 70, 0.25)" stroke-width="1"/>
+
+  <!-- Linhas diagonais de corte -->
+  <line x1="360" y1="190" x2="370" y2="200" stroke="#e63946" stroke-width="2"/>
+  <line x1="440" y1="190" x2="430" y2="200" stroke="#e63946" stroke-width="2"/>
+  <line x1="360" y1="270" x2="370" y2="260" stroke="#e63946" stroke-width="2"/>
+  <line x1="440" y1="270" x2="430" y2="260" stroke="#e63946" stroke-width="2"/>
+
+  <!-- Tipografia de Telemetria e Status -->
+  <text x="400" y="325" font-family="'Courier New', monospace" font-size="16" font-weight="700" fill="#e63946" letter-spacing="4" text-anchor="middle">
+    [ INTEL // RECON_DATA ]
+  </text>
+  <text x="400" y="350" font-family="'Courier New', monospace" font-size="12" fill="rgba(255, 255, 255, 0.5)" letter-spacing="3" text-anchor="middle">
+    SYS_ID: OP-MISSION // STATUS: ARCHIVED
+  </text>
+
+  <!-- Marcadores táticos no topo e rodapé -->
+  <text x="55" y="60" font-family="'Courier New', monospace" font-size="10" fill="rgba(230, 57, 70, 0.7)" letter-spacing="1">
+    SYS_LOC: 140.85_FRQ
+  </text>
+  <text x="745" y="60" font-family="'Courier New', monospace" font-size="10" fill="rgba(230, 57, 70, 0.7)" letter-spacing="1" text-anchor="end">
+    SIG: OPTIMAL
+  </text>
+  <text x="55" y="455" font-family="'Courier New', monospace" font-size="10" fill="rgba(255, 255, 255, 0.3)" letter-spacing="1">
+    MISSION_INTEL_INDEX
+  </text>
+  <text x="745" y="455" font-family="'Courier New', monospace" font-size="10" fill="rgba(255, 255, 255, 0.3)" letter-spacing="1" text-anchor="end">
+    SECTOR_07
+  </text>
+</svg>
