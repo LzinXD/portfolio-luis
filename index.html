@@ -26,6 +26,17 @@
 
   <body>
     <!-- ====================================================================
+         EFEITOS VISUAIS DE MONITOR CRT (GRADE DE FÓSFORO, FEIXE E VINHETA)
+         ==================================================================== -->
+    <div class="crt-overlay" aria-hidden="true">
+      <div class="crt-scanlines"></div>
+      <div class="crt-beam"></div>
+      <div class="crt-vignette"></div>
+      <div class="crt-flicker"></div>
+      <div class="crt-noise"></div>
+    </div>
+
+    <!-- ====================================================================
          1. TELA DE CARREGAMENTO (BOOT SCREEN)
          Efeito de terminal que exibe progresso simulado e desaparece em seguida.
          ==================================================================== -->
@@ -87,6 +98,12 @@
           <li><a href="#projects" class="nav-link">MISSÕES</a></li>
           <li><a href="#about" class="nav-link">INTEL</a></li>
           <li><a href="#contact" class="nav-link">CONTATO</a></li>
+          <li>
+            <button id="crt-toggle" class="crt-toggle-btn font-mono" type="button" aria-label="Alternar Efeito CRT">
+              <span class="crt-toggle-indicator"></span>
+              <span id="crt-toggle-text">CRT: ON</span>
+            </button>
+          </li>
         </ul>
 
         <!-- Botão sanduíche para abrir menu em dispositivos móveis -->
@@ -100,6 +117,10 @@
         <a href="#projects" class="nav-mobile-link">▸ MISSÕES</a>
         <a href="#about" class="nav-mobile-link">▸ INTEL</a>
         <a href="#contact" class="nav-mobile-link">▸ CONTATO</a>
+        <button id="crt-toggle-mobile" class="crt-toggle-btn font-mono" type="button" style="margin-top: 0.5rem; justify-content: center; width: 100%;">
+          <span class="crt-toggle-indicator"></span>
+          <span id="crt-toggle-text-mobile">CRT: ON</span>
+        </button>
       </div>
     </nav>
 
@@ -428,6 +449,7 @@
          <div class="codec-container hud-frame">
            <div class="codec-top-panel">
              <div class="codec-portrait">
+               <span class="codec-tx-badge font-mono" id="codec-tx-badge">TX</span>
                <img src="/assets/images/foto_luis.jpg" alt="Foto de Luis Bacelar" class="about-photo" />
                <span class="codec-portrait-label">OPERATIVE<br />LUIS</span>
              </div>
@@ -435,26 +457,33 @@
              <div class="codec-display">
                <div class="codec-display-header">
                  <span>PTT // INTEL_CHANNEL</span>
+                 <button id="codec-sfx-toggle" class="codec-sfx-btn font-mono" type="button" aria-label="Alternar som do Codec">[SFX: ON]</button>
                  <span class="codec-live"><span></span> LIVE</span>
                </div>
                <div class="codec-signal-meter" id="codec-signal-meter" aria-label="Força do sinal"></div>
                <div class="codec-frequency">140.85 <small>MHz</small></div>
+               <div class="codec-status-row font-mono">
+                 <span id="codec-transmitting-status">RX // STANDBY</span>
+                 <span class="codec-enc">ENCRYPTED</span>
+               </div>
                <div class="codec-controls">
-                 <span>▼ MEM. 01</span>
+                 <span>▼ MEM. 01 // LUIS</span>
                  <span>▲ TUNE ►</span>
                </div>
              </div>
 
-              <div class="codec-portrait codec-secondary-portrait">
-                <img src="/assets/images/gato.jpg" alt="Foto de meowLot" class="about-photo" />
-                <span class="codec-portrait-label">MEOWLOT</span>
-              </div>
+             <div class="codec-portrait codec-secondary-portrait">
+               <span class="codec-tx-badge font-mono codec-rx-badge">RX</span>
+               <img src="/assets/images/gato.jpg" alt="Foto de meowLot" class="about-photo" />
+               <span class="codec-portrait-label">MEOWLOT</span>
+             </div>
            </div>
 
            <button class="codec-dialog" id="codec-dialog" type="button" aria-label="Avançar mensagem da Intel">
              <span class="codec-dialog-label">▸ TRANSMISSÃO // SOBRE O OPERADOR</span>
              <span class="codec-dialog-text" id="codec-dialog-text"></span><span class="codec-cursor" aria-hidden="true"></span>
-         </button>
+             <span class="codec-next-indicator font-mono" aria-hidden="true">CLIQUE P/ AVANÇAR ▸</span>
+           </button>
          </div>
 
          <div class="about-data-grid">

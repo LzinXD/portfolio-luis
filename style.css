@@ -44,3 +44,6 @@
 
 /* 14. Cursor customizado estilo mira HUD tática */
 @import './css/cursor.css';
+
+/* 15. Efeitos visuais CRT monitor tático */
+@import './css/crt.css';
